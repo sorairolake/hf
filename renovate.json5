@@ -3,12 +3,12 @@
 // SPDX-License-Identifier: Apache-2.0 OR MIT
 
 {
-  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": [
+  $schema: "https://docs.renovatebot.com/renovate-schema.json",
+  extends: [
     "config:recommended",
     "docker:pinDigests",
     "helpers:pinGitHubActionDigests",
     "schedule:weekly",
   ],
-  "minimumReleaseAge": "7 days",
+  minimumReleaseAge: "7 days",
 }
