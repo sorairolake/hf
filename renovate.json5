@@ -8,7 +8,7 @@
     "config:recommended",
     "docker:pinDigests",
     "helpers:pinGitHubActionDigests",
-    "schedule:weekly"
+    "schedule:weekly",
   ],
-  "minimumReleaseAge": "7 days"
+  "minimumReleaseAge": "7 days",
 }
