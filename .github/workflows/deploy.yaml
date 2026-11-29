@@ -42,7 +42,7 @@ jobs:
       - name: Build a book
         run: just build-book
       - name: Minify a book
-        uses: docker://tdewolff/minify:latest
+        uses: docker://tdewolff/minify:v2.25.0
         with:
           args: --exclude "build/site/_/**" -o build/ -r build/
       - name: Upload artifact
