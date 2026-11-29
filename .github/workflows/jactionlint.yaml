@@ -27,6 +27,6 @@ jobs:
         with:
           persist-credentials: false
       - name: Run linter
-        uses: docker://ghcr.io/jdx/jactionlint:latest
+        uses: docker://ghcr.io/jdx/jactionlint:2.7.0
         with:
           args: --verbose --format github --profile correctness
