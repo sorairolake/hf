@@ -9,6 +9,7 @@
     "docker:pinDigests",
     "helpers:pinGitHubActionDigests",
     "schedule:weekly",
+    ":configMigration",
   ],
   minimumReleaseAge: "7 days",
 }
