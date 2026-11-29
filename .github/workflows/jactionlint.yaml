@@ -27,7 +27,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Run linter
-        uses: jdx/jactionlint@v2.7.0
+        uses: jdx/jactionlint@1342457921f4894b882889c5beaa42ff39d417e4 # v2.7.0
         with:
           profile: correctness
           args: --verbose
