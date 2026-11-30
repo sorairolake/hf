@@ -20,6 +20,10 @@ project adheres to https://semver.org/[Semantic Versioning].
 
 * Implement extension traits to `Path` ({pull-request-url}/660[#660])
 
+=== Changed
+
+* Bump MSRV to 1.87.0 ({pull-request-url}/727[#727])
+
 == {compare-url}/v0.5.1\...v0.6.0[0.6.0] - 2026-01-27
 
 === Added
