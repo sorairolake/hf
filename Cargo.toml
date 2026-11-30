@@ -6,7 +6,7 @@
 name = "hf"
 version = "0.6.0"
 edition = "2024"
-rust-version = "1.85.0"
+rust-version = "1.87.0"
 description = "Cross-platform hidden file library and utility"
 documentation = "https://docs.rs/hf"
 homepage = "https://sorairolake.github.io/hf/"

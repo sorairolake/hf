@@ -116,7 +116,7 @@ See the [documentation][docs-url] for more details.
 
 ## Minimum supported Rust version
 
-The minimum supported Rust version (MSRV) of this library is v1.85.0.
+The minimum supported Rust version (MSRV) of this library is v1.87.0.
 
 ## Command-line options
 
