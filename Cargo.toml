@@ -34,7 +34,7 @@ required-features = ["application"]
 
 [dependencies]
 anyhow = { version = "1.0.104", optional = true }
-clap_complete = { version = "4.6.3", optional = true }
+clap_complete = { version = "4.6.12", optional = true }
 clap_complete_nushell = { version = "4.6.0", optional = true }
 log = { version = "0.4.29", optional = true }
 sealed = "0.7.0"
