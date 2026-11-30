@@ -12,4 +12,11 @@
     ":configMigration",
   ],
   minimumReleaseAge: "7 days",
+  cargo: {
+    extends: [":maintainLockFilesWeekly"],
+    rangeStrategy: "bump",
+  },
+  npm: {
+    extends: [":maintainLockFilesWeekly"],
+  },
 }
