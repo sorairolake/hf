@@ -33,7 +33,7 @@ name = "hf"
 required-features = ["application"]
 
 [dependencies]
-anyhow = { version = "1.0.104", optional = true }
+anyhow = { version = "1.0.105", optional = true }
 clap_complete = { version = "4.6.12", optional = true }
 clap_complete_nushell = { version = "4.6.3", optional = true }
 log = { version = "0.4.35", optional = true }
@@ -47,7 +47,7 @@ features = ["derive", "wrap_help"]
 optional = true
 
 [dev-dependencies]
-anyhow = "1.0.104"
+anyhow = "1.0.105"
 assert_cmd = "2.2.2"
 clap = { version = "4.6.9", features = ["derive"] }
 predicates = "3.1.4"
