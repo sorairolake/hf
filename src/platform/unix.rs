@@ -9,7 +9,7 @@ mod path;
 use std::{
     ffi::OsStr,
     fs,
-    io::{self, Error, ErrorKind},
+    io::{self, ErrorKind},
     path::{Path, PathBuf},
 };
 
@@ -19,17 +19,17 @@ pub(crate) fn is_hidden(path: &Path) -> io::Result<bool> {
     let file_name = path
         .file_name()
         .and_then(OsStr::to_str)
-        .ok_or_else(|| Error::from(ErrorKind::InvalidInput))?;
+        .ok_or_else(|| ErrorKind::InvalidInput.into())?;
     Ok(file_name.starts_with('.'))
 }
 
 pub(crate) fn hide(path: &Path) -> io::Result<()> {
-    let dest_path = hidden_file_name(path).ok_or_else(|| Error::from(ErrorKind::InvalidInput))?;
+    let dest_path = hidden_file_name(path).ok_or_else(|| ErrorKind::InvalidInput.into())?;
     fs::rename(path, dest_path)
 }
 
 pub(crate) fn show(path: &Path) -> io::Result<()> {
-    let dest_path = normal_file_name(path).ok_or_else(|| Error::from(ErrorKind::InvalidInput))?;
+    let dest_path = normal_file_name(path).ok_or_else(|| ErrorKind::InvalidInput.into())?;
     fs::rename(path, dest_path)
 }
 
