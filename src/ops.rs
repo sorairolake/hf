@@ -78,7 +78,9 @@ use crate::platform::imp;
 /// # }
 /// ```
 pub fn is_hidden(path: impl AsRef<Path>) -> io::Result<bool> {
-    let inner = |path: &Path| -> io::Result<bool> { imp::is_hidden(path) };
+    fn inner(path: &Path) -> io::Result<bool> {
+        imp::is_hidden(path)
+    }
     inner(path.as_ref())
 }
 
@@ -163,7 +165,9 @@ pub fn is_hidden(path: impl AsRef<Path>) -> io::Result<bool> {
 ///
 /// [`SetFileAttributesW`]: https://learn.microsoft.com/en-us/windows/win32/api/fileapi/nf-fileapi-setfileattributesw
 pub fn hide(path: impl AsRef<Path>) -> io::Result<()> {
-    let inner = |path: &Path| -> io::Result<()> { imp::hide(path) };
+    fn inner(path: &Path) -> io::Result<()> {
+        imp::hide(path)
+    }
     inner(path.as_ref())
 }
 
@@ -257,6 +261,8 @@ pub fn hide(path: impl AsRef<Path>) -> io::Result<()> {
 ///
 /// [`SetFileAttributesW`]: https://learn.microsoft.com/en-us/windows/win32/api/fileapi/nf-fileapi-setfileattributesw
 pub fn show(path: impl AsRef<Path>) -> io::Result<()> {
-    let inner = |path: &Path| -> io::Result<()> { imp::show(path) };
+    fn inner(path: &Path) -> io::Result<()> {
+        imp::show(path)
+    }
     inner(path.as_ref())
 }
