@@ -62,14 +62,14 @@ pub(crate) fn show(path: &Path) -> io::Result<()> {
 /// assert_eq!(unix::hidden_file_name("foo.txt/.."), None);
 /// ```
 pub fn hidden_file_name(path: impl AsRef<Path>) -> Option<PathBuf> {
-    let inner = |path: &Path| -> Option<PathBuf> {
+    fn inner(path: &Path) -> Option<PathBuf> {
         let file_name = path
             .file_name()
             .and_then(OsStr::to_str)
             .filter(|n| !n.starts_with('.'))?;
         let file_name = String::from('.') + file_name;
         Some(path.with_file_name(file_name))
-    };
+    }
     inner(path.as_ref())
 }
 
@@ -102,14 +102,14 @@ pub fn hidden_file_name(path: impl AsRef<Path>) -> Option<PathBuf> {
 /// assert_eq!(unix::normal_file_name(".foo.txt/.."), None);
 /// ```
 pub fn normal_file_name(path: impl AsRef<Path>) -> Option<PathBuf> {
-    let inner = |path: &Path| -> Option<PathBuf> {
+    fn inner(path: &Path) -> Option<PathBuf> {
         let file_name = path
             .file_name()
             .and_then(OsStr::to_str)
             .filter(|n| n.starts_with('.'))?;
         let file_name = file_name.trim_start_matches('.');
         Some(path.with_file_name(file_name))
-    };
+    }
     inner(path.as_ref())
 }
 
