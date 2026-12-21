@@ -89,7 +89,7 @@ impl PathExt for Path {
 
 #[cfg(test)]
 mod tests {
-    use std::{ffi::OsStr, fs::File, os::unix::ffi::OsStrExt};
+    use std::{ffi::OsStr, os::unix::ffi::OsStrExt};
 
     use super::*;
 
